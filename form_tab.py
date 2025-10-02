@@ -157,10 +157,11 @@ def form_tab():
 
         cash_withdrawn = st.number_input(
             Text("Cash Withdrawn"),
-            value=st.session_state.get('cash_withdrawn', 0),
+            value=denomination_total,
             min_value=0,
             step=100
         )
+
 
         # Calculate closing cash and display
         closing_cash = denomination_total - cash_withdrawn
