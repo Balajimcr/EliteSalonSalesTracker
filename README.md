@@ -1,6 +1,6 @@
-# Elite Unisex Salon Management System
+# Daily Accounts Management System
 
-A comprehensive Streamlit-based management system for salon operations, including daily sales tracking, employee salary management, expense monitoring, and Google Sheets integration.
+A comprehensive Streamlit-based management system for Small Business operations, including daily sales tracking, employee salary management, expense monitoring, and Google Sheets integration.
 
 ## Features
 
@@ -83,9 +83,9 @@ Update the following settings in `config.py`:
 
 ```python
 # Shop Information
-SHOP_NAME = "Your Salon Name"
+SHOP_NAME = "Your Shop Name"
 BRANCH_NAME = "Your Branch Name"
-UserDirectoryPath = "Data/YourSalonName/"
+UserDirectoryPath = "Data/YourShopName/"
 
 # Employee Names (default)
 employee_names_def = ["Employee 1", "Employee 2", "Employee 3", "Employee 4"]
@@ -243,7 +243,7 @@ For issues or questions:
 
 ## License
 
-This project is proprietary software for Elite Unisex Salon operations.
+This project is proprietary software for the Elite Daily Accounts Application.
 
 ---
 
